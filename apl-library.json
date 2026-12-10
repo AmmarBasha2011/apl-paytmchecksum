@@ -3,7 +3,7 @@
  "package": "paytmchecksum",
  "version": "1.0.0",
  "title": "مكتبة paytmchecksum للغة APL",
- "description": "مكتبة paytmchecksum للغة APL. كلمات عربية للغة APL تلف حزمة paytmchecksum.",
+ "description": "توليد بصمات التحقق والتحقق منها بأسماء عربية: التوقيع والمعاملات.",
  "entry": "paytmchecksum_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
