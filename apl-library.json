@@ -1,20 +1,21 @@
 {
- "name": "paytmchecksum",
- "package": "paytmchecksum",
- "version": "1.0.0",
- "title": "مكتبة paytmchecksum للغة APL",
- "description": "توليد بصمات التحقق والتحقق منها بأسماء عربية: التوقيع والمعاملات.",
- "entry": "paytmchecksum_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "paytmchecksum"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "paytmchecksum"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-paytmchecksum"
+  "name": "paytmchecksum",
+  "package": "paytmchecksum",
+  "version": "1.0.0",
+  "title": "مكتبة paytmchecksum للغة APL",
+  "description": "توليد بصمات التحقق والتحقق منها بأسماء عربية: التوقيع والمعاملات. pycryptodome (~2 MB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "paytmchecksum_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "paytmchecksum",
+    "pycryptodome"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "paytmchecksum"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-paytmchecksum"
 }
